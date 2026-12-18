@@ -1,0 +1,29 @@
+appId: com.alienmorph.wmp.player
+productName: AlienMorph Player
+copyright: Copyright © 2026 AlienMorph Audio Lab
+directories:
+  output: release
+  buildResources: electron
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: electron/icon.png
+  artifactName: "${productName}-${version}-Win11-${arch}-${target}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: AlienMorph Player
+portable:
+  artifactName: "${productName}-${version}-Win11-${arch}-Portable.${ext}"

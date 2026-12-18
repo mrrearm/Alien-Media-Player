@@ -1,0 +1,6 @@
+{
+  "name": "AlienMorph Player — Windows 11 Audio Deck",
+  "description": "Riproduttore musicale ispirato alla classica skin animata Alien di Windows Media Player, con equalizzatore grafico a 10 bande, effetti visivi reattivi ed esportazione Electron per Windows 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
