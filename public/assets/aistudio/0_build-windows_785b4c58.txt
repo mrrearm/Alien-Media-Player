@@ -1,0 +1,201 @@
+﻿2026-12-18T02:46:26.2358716Z Current runner version: '2.338.2'
+2026-12-18T02:46:26.2557982Z ##[group]Runner Image Provisioner
+2026-12-18T02:46:26.2558812Z Hosted Compute Agent
+2026-12-18T02:46:26.2559357Z Version: 20261207.648
+2026-12-18T02:46:26.2559880Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-18T02:46:26.2560466Z Build Date: 2026-12-07T12:11:09Z
+2026-12-18T02:46:26.2560999Z Worker ID: {5ded183a-2184-46da-934f-30cd1eab8073}
+2026-12-18T02:46:26.2561612Z Region: centralus
+2026-12-18T02:46:26.2562033Z Cloud: Azure
+2026-12-18T02:46:26.2562482Z ##[endgroup]
+2026-12-18T02:46:26.2563580Z ##[group]Operating System
+2026-12-18T02:46:26.2564146Z Microsoft Windows Server 2025
+2026-12-18T02:46:26.2564632Z 10.0.26100
+2026-12-18T02:46:26.2565598Z Datacenter
+2026-12-18T02:46:26.2566029Z ##[endgroup]
+2026-12-18T02:46:26.2566497Z ##[group]Runner Image
+2026-12-18T02:46:26.2566974Z Image: windows-2025-vs2026
+2026-12-18T02:46:26.2567418Z Version: 20261213.340.1
+2026-12-18T02:46:26.2568854Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261213.340/images/windows/Windows2025-VS2026-Readme.md
+2026-12-18T02:46:26.2570212Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261213.340
+2026-12-18T02:46:26.2570971Z ##[endgroup]
+2026-12-18T02:46:26.2571906Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T02:46:26.2573954Z Contents: write
+2026-12-18T02:46:26.2574450Z Metadata: read
+2026-12-18T02:46:26.2574981Z ##[endgroup]
+2026-12-18T02:46:26.2576920Z Secret source: Actions
+2026-12-18T02:46:26.2577612Z Cache mode: write
+2026-12-18T02:46:26.2578131Z Prepare workflow directory
+2026-12-18T02:46:26.3438143Z Prepare all required actions
+2026-12-18T02:46:26.3485576Z Getting action download info
+2026-12-18T02:46:26.7054768Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-18T02:46:26.8298141Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-18T02:46:26.9712326Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-18T02:46:27.1787426Z Download action repository 'softprops/action-gh-release@v2' (SHA:3bb12739c298aeb8a4eeaf626c5b8d85266b0e65)
+2026-12-18T02:46:27.6640313Z Complete job name: build-windows
+2026-12-18T02:46:27.8436194Z ##[group]Run actions/checkout@v4
+2026-12-18T02:46:27.8438782Z with:
+2026-12-18T02:46:27.8439663Z   repository: mrrearm/Alien-Media-Player
+2026-12-18T02:46:27.8443858Z   token: ***
+2026-12-18T02:46:27.8444298Z   ssh-strict: true
+2026-12-18T02:46:27.8444740Z   ssh-user: git
+2026-12-18T02:46:27.8445216Z   persist-credentials: true
+2026-12-18T02:46:27.8445729Z   clean: true
+2026-12-18T02:46:27.8446163Z   sparse-checkout-cone-mode: true
+2026-12-18T02:46:27.8447255Z   fetch-depth: 1
+2026-12-18T02:46:27.8447828Z   fetch-tags: false
+2026-12-18T02:46:27.8448382Z   show-progress: true
+2026-12-18T02:46:27.8448870Z   lfs: false
+2026-12-18T02:46:27.8449274Z   submodules: false
+2026-12-18T02:46:27.8449797Z   set-safe-directory: true
+2026-12-18T02:46:27.8450352Z   allow-unsafe-pr-checkout: false
+2026-12-18T02:46:27.8451233Z env:
+2026-12-18T02:46:27.8451696Z   CSC_IDENTITY_AUTO_DISCOVERY: false
+2026-12-18T02:46:27.8452228Z ##[endgroup]
+2026-12-18T02:46:27.9881220Z Syncing repository: mrrearm/Alien-Media-Player
+2026-12-18T02:46:27.9883410Z ##[group]Getting Git version info
+2026-12-18T02:46:27.9884261Z Working directory is 'D:\a\Alien-Media-Player\Alien-Media-Player'
+2026-12-18T02:46:28.1389660Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-18T02:46:28.5735759Z git version 2.56.1.windows.2
+2026-12-18T02:46:28.5786258Z ##[endgroup]
+2026-12-18T02:46:28.5806831Z Temporarily overriding HOME='D:\a\_temp\9544ceeb-578c-4fea-8371-7a98db445665' before making global git config changes
+2026-12-18T02:46:28.5808830Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T02:46:28.5817039Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Alien-Media-Player\Alien-Media-Player
+2026-12-18T02:46:28.6546264Z Deleting the contents of 'D:\a\Alien-Media-Player\Alien-Media-Player'
+2026-12-18T02:46:28.6551707Z ##[group]Initializing the repository
+2026-12-18T02:46:28.6559595Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\Alien-Media-Player\Alien-Media-Player
+2026-12-18T02:46:28.7816618Z Initialized empty Git repository in D:/a/Alien-Media-Player/Alien-Media-Player/.git/
+2026-12-18T02:46:28.7874665Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mrrearm/Alien-Media-Player
+2026-12-18T02:46:28.8689963Z ##[endgroup]
+2026-12-18T02:46:28.8691888Z ##[group]Disabling automatic garbage collection
+2026-12-18T02:46:28.8699799Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-18T02:46:28.9048158Z ##[endgroup]
+2026-12-18T02:46:28.9049746Z ##[group]Setting up auth
+2026-12-18T02:46:28.9061919Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T02:46:28.9407798Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-18T02:46:30.9040954Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T02:46:30.9368022Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-18T02:46:31.4875007Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T02:46:31.5224707Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-18T02:46:32.0765497Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-18T02:46:32.1121108Z ##[endgroup]
+2026-12-18T02:46:32.1121987Z ##[group]Fetching the repository
+2026-12-18T02:46:32.1135887Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1fc252100c8507b05a7dc5fb099af849ee1dcab0:refs/remotes/origin/main
+2026-12-18T02:46:34.0004427Z From https://github.com/mrrearm/Alien-Media-Player
+2026-12-18T02:46:34.0007177Z  * [new ref]         1fc252100c8507b05a7dc5fb099af849ee1dcab0 -> origin/main
+2026-12-18T02:46:34.0055062Z ##[endgroup]
+2026-12-18T02:46:34.0056017Z ##[group]Determining the checkout info
+2026-12-18T02:46:34.0057640Z ##[endgroup]
+2026-12-18T02:46:34.0069717Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-18T02:46:34.0653836Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-18T02:46:34.1028869Z ##[group]Checking out the ref
+2026-12-18T02:46:34.1039198Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B main refs/remotes/origin/main
+2026-12-18T02:46:34.6070916Z Switched to a new branch 'main'
+2026-12-18T02:46:34.7714066Z branch 'main' set up to track 'origin/main'.
+2026-12-18T02:46:34.7764760Z ##[endgroup]
+2026-12-18T02:46:34.8489909Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-18T02:46:34.8788610Z 1fc252100c8507b05a7dc5fb099af849ee1dcab0
+2026-12-18T02:46:34.9258319Z ##[group]Run actions/setup-node@v4
+2026-12-18T02:46:34.9258741Z with:
+2026-12-18T02:46:34.9259021Z   node-version: 22
+2026-12-18T02:46:34.9259307Z   always-auth: false
+2026-12-18T02:46:34.9259570Z   check-latest: false
+2026-12-18T02:46:34.9261976Z   token: ***
+2026-12-18T02:46:34.9262216Z env:
+2026-12-18T02:46:34.9262492Z   CSC_IDENTITY_AUTO_DISCOVERY: false
+2026-12-18T02:46:34.9262834Z ##[endgroup]
+2026-12-18T02:46:35.0943215Z (node:2316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-18T02:46:35.0944849Z Found in cache @ C:\hostedtoolcache\windows\node\22.24.0\x64
+2026-12-18T02:46:35.0945517Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-18T02:46:35.0946860Z ##[group]Environment details
+2026-12-18T02:46:39.6652417Z node: v22.24.0
+2026-12-18T02:46:39.6653618Z npm: 10.9.9
+2026-12-18T02:46:39.6653944Z yarn: 1.22.22
+2026-12-18T02:46:39.6655055Z ##[endgroup]
+2026-12-18T02:46:39.6961821Z ##[group]Run npm install --legacy-peer-deps
+2026-12-18T02:46:39.6962442Z [36;1mnpm install --legacy-peer-deps[0m
+2026-12-18T02:46:39.7469227Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-18T02:46:39.7469650Z env:
+2026-12-18T02:46:39.7469952Z   CSC_IDENTITY_AUTO_DISCOVERY: false
+2026-12-18T02:46:39.7470263Z ##[endgroup]
+2026-12-18T02:47:00.6596819Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+2026-12-18T02:47:02.0568067Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-18T02:47:02.7971288Z npm warn deprecated boolean@3.2.0: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+2026-12-18T02:47:05.3957818Z npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-18T02:47:16.9332844Z 
+2026-12-18T02:47:16.9334146Z added 463 packages, and audited 470 packages in 37s
+2026-12-18T02:47:16.9335567Z 
+2026-12-18T02:47:16.9335840Z 78 packages are looking for funding
+2026-12-18T02:47:16.9336348Z   run `npm fund` for details
+2026-12-18T02:47:17.0159406Z 
+2026-12-18T02:47:17.0161107Z 11 vulnerabilities (8 moderate, 3 high)
+2026-12-18T02:47:17.0161588Z 
+2026-12-18T02:47:17.0161966Z To address issues that do not require attention, run:
+2026-12-18T02:47:17.0162343Z   npm audit fix
+2026-12-18T02:47:17.0162509Z 
+2026-12-18T02:47:17.0162681Z To address all issues (including breaking changes), run:
+2026-12-18T02:47:17.0163180Z   npm audit fix --force
+2026-12-18T02:47:17.0163364Z 
+2026-12-18T02:47:17.0163535Z Run `npm audit` for details.
+2026-12-18T02:47:18.1112236Z ##[group]Run npm run build
+2026-12-18T02:47:18.1112746Z [36;1mnpm run build[0m
+2026-12-18T02:47:18.1174877Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-18T02:47:18.1175267Z env:
+2026-12-18T02:47:18.1175538Z   CSC_IDENTITY_AUTO_DISCOVERY: false
+2026-12-18T02:47:18.1175835Z ##[endgroup]
+2026-12-18T02:47:18.7369075Z 
+2026-12-18T02:47:18.7370627Z > alienmorph-player@1.0.0 build
+2026-12-18T02:47:18.7371203Z > vite build
+2026-12-18T02:47:18.7371327Z 
+2026-12-18T02:47:19.1374443Z [33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+2026-12-18T02:47:19.1375285Z   - `__dirname` (vite.config.ts:23:40). Use `import.meta.dirname` instead
+2026-12-18T02:47:19.1376288Z Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+2026-12-18T02:47:19.1707104Z [36mvite v8.4.4 [32mbuilding client environment for production...[36m[39m
+2026-12-18T02:47:19.1818164Z transforming...
+2026-12-18T02:47:19.3526988Z ✓ 1668 modules transformed.
+2026-12-18T02:47:19.3957335Z rendering chunks...
+2026-12-18T02:47:19.4441108Z computing gzip size...
+2026-12-18T02:47:19.4486116Z dist/index.html                   1.49 kB │ gzip:  0.66 kB
+2026-12-18T02:47:19.4486906Z dist/assets/index-POriOEkZ.css   31.39 kB │ gzip:  6.53 kB
+2026-12-18T02:47:19.4487432Z dist/assets/index--jzhZKfE.js   280.23 kB │ gzip: 86.57 kB
+2026-12-18T02:47:19.4488025Z 
+2026-12-18T02:47:19.4492629Z [32m✓ built in 277ms[39m
+2026-12-18T02:47:19.8192040Z ##[group]Run npx electron-builder --config electron-builder.yml --win --x64 --publish never
+2026-12-18T02:47:19.8192772Z [36;1mnpx electron-builder --config electron-builder.yml --win --x64 --publish never[0m
+2026-12-18T02:47:19.8254531Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-18T02:47:19.8254907Z env:
+2026-12-18T02:47:19.8255202Z   CSC_IDENTITY_AUTO_DISCOVERY: false
+2026-12-18T02:47:19.8255499Z ##[endgroup]
+2026-12-18T02:47:21.3849164Z   • electron-builder  version=26.18.0 os=10.0.26100
+2026-12-18T02:47:21.3927249Z   • loaded configuration  file=D:\a\Alien-Media-Player\Alien-Media-Player\electron-builder.yml
+2026-12-18T02:47:21.3957862Z   • description is missed in the package.json  appPackageFile=D:\a\Alien-Media-Player\Alien-Media-Player\package.json
+2026-12-18T02:47:21.3959449Z   • author is missed in the package.json  appPackageFile=D:\a\Alien-Media-Player\Alien-Media-Player\package.json
+2026-12-18T02:47:22.2640309Z   • executing @electron/rebuild  electronVersion=35.7.5 arch=x64 buildFromSource=false workspaceRoot=D:\a\Alien-Media-Player\Alien-Media-Player projectDir=./ appDir=./
+2026-12-18T02:47:22.2641332Z   • installing native dependencies  arch=x64
+2026-12-18T02:47:22.5322993Z   • completed installing native dependencies
+2026-12-18T02:47:22.5401848Z   • packaging       platform=win32 arch=x64 electron=35.7.5 appOutDir=release\win-unpacked
+2026-12-18T02:47:22.6559853Z   • downloaded      label=electron progress=100%
+2026-12-18T02:47:25.3992037Z   • downloaded electron zip extracted successfully  output=D:\a\Alien-Media-Player\Alien-Media-Player\release\win-unpacked
+2026-12-18T02:47:25.4127696Z   • searching for node modules  pm=npm searchDir=D:\a\Alien-Media-Player\Alien-Media-Player
+2026-12-18T02:47:28.2033445Z   • duplicate dependency references  dependencies=["fetch-blob@3.2.0","gaxios@7.3.1","ecdsa-sig-formatter@1.0.11","@types/node@22.20.8","@jridgewell/trace-mapping@0.3.31","lightningcss@1.33.0","@emnapi/wasi-threads@1.2.3","@emnapi/core@1.11.3","@emnapi/runtime@1.11.3","@tybys/wasm-util@0.10.3","vite@8.4.4","vite@8.4.4","http-errors@2.0.1","on-finished@2.4.2","qs@6.16.3","http-errors@2.0.1","iconv-lite@0.4.24","type-is@1.6.18","on-finished@2.4.2","get-intrinsic@1.3.0","call-bind-apply-helpers@1.0.2","call-bind-apply-helpers@1.0.2","es-object-atoms@1.1.2","call-bound@1.0.4","get-intrinsic@1.3.0","side-channel-map@1.0.1","http-errors@2.0.1","on-finished@2.4.2","send@0.19.2","mime-types@2.1.35"]
+2026-12-18T02:47:37.7324611Z   • updating asar integrity executable resource  executablePath=release\win-unpacked\AlienMorph Player.exe
+2026-12-18T02:47:37.9354844Z   • downloaded      label=icons-bundle.tar.gz progress=100%
+2026-12-18T02:47:39.1733597Z   • no code signing certificate configured, signing is skipped  path=release\win-unpacked\AlienMorph Player.exe
+2026-12-18T02:47:39.1798114Z   ⨯ cannot expand pattern "${productName}-${version}-Win11-${arch}-${target}.${ext}": macro target is not defined
+2026-12-18T02:47:39.2827105Z ##[error]Process completed with exit code 1.
+2026-12-18T02:47:39.3078346Z Post job cleanup.
+2026-12-18T02:47:39.4703156Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-18T02:47:39.5014350Z git version 2.56.1.windows.2
+2026-12-18T02:47:39.5088372Z Temporarily overriding HOME='D:\a\_temp\0304416f-1bf5-4294-831a-443cd7c482be' before making global git config changes
+2026-12-18T02:47:39.5089231Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T02:47:39.5099931Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Alien-Media-Player\Alien-Media-Player
+2026-12-18T02:47:39.5478331Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T02:47:39.5844072Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-18T02:47:40.1085072Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T02:47:40.1371745Z http.https://github.com/.extraheader
+2026-12-18T02:47:40.1416167Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-18T02:47:40.1753380Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-18T02:47:40.7021388Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T02:47:40.7343153Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-18T02:47:41.2769339Z Cleaning up orphan processes
+2026-12-18T02:47:41.3482668Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

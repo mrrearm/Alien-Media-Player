@@ -18,8 +18,8 @@ win:
       arch:
         - x64
   icon: electron/icon.png
-  artifactName: "${productName}-${version}-Win11-${arch}-${target}.${ext}"
 nsis:
+  artifactName: "${productName}-${version}-Win11-${arch}-Setup.${ext}"
   oneClick: false
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
