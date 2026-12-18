@@ -70,9 +70,9 @@ export default function App() {
 
   const isElectron = Boolean(window.electronAPI?.isElectron);
 
-  // Skin & Workspace State
+  // Skin & Workspace State (launches directly as floating transparent widget in Windows 11 Electron)
   const [skinOpen, setSkinOpen] = useState(true);
-  const [widgetOnly, setWidgetOnly] = useState(false);
+  const [widgetOnly, setWidgetOnly] = useState(() => Boolean(window.electronAPI?.isElectron));
   const [showVisualizer, setShowVisualizer] = useState(true);
   const [showEq, setShowEq] = useState(true);
   const [showPlaylist, setShowPlaylist] = useState(true);
@@ -434,7 +434,7 @@ export default function App() {
     setWidgetOnly(next);
     if (window.electronAPI?.setWindowSize) {
       if (next) {
-        window.electronAPI.setWindowSize(480, 650);
+        window.electronAPI.setWindowSize(440, 640);
       } else {
         window.electronAPI.setWindowSize(1180, 760);
       }
@@ -451,6 +451,13 @@ export default function App() {
 
   return (
     <div
+      onDragOver={(e) => e.preventDefault()}
+      onDrop={(e) => {
+        if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+          e.preventDefault();
+          addFilesFromList(e.dataTransfer.files);
+        }
+      }}
       className={`min-h-screen flex flex-col ${
         isElectron && widgetOnly ? 'bg-transparent' : 'bg-[#06090f]'
       } text-slate-100`}
@@ -542,8 +549,14 @@ export default function App() {
         }`}
       >
         {widgetOnly ? (
-          <div className="flex flex-col items-center gap-4">
-            <div className="electron-no-drag flex items-center gap-2">
+          <div className="group flex flex-col items-center gap-2">
+            <div
+              className={`electron-no-drag flex items-center gap-2 transition-opacity duration-200 ${
+                isElectron
+                  ? 'opacity-0 group-hover:opacity-100 focus-within:opacity-100'
+                  : 'opacity-100'
+              }`}
+            >
               <button
                 type="button"
                 onClick={handleToggleWidgetMode}
@@ -610,6 +623,7 @@ export default function App() {
               }}
               onOpenFiles={() => void handleOpenFiles()}
               theme={theme}
+              floatingTransparent={isElectron && widgetOnly}
               onMinimizeWindow={window.electronAPI?.minimize}
               onCloseWindow={window.electronAPI?.close}
             />

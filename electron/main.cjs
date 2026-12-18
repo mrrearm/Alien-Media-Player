@@ -13,10 +13,10 @@ function createWindow() {
   const isDev = !app.isPackaged && process.env.ELECTRON_START_URL;
 
   mainWindow = new BrowserWindow({
-    width: 1180,
-    height: 760,
-    minWidth: 460,
-    minHeight: 580,
+    width: 440,
+    height: 640,
+    minWidth: 380,
+    minHeight: 520,
     transparent: true,
     frame: false,
     hasShadow: false,
@@ -76,8 +76,8 @@ ipcMain.handle('window-always-on-top', (_event, flag) => {
 
 ipcMain.on('window-set-size', (_event, width, height) => {
   if (!mainWindow) return;
-  const w = Math.max(460, Math.round(Number(width) || 1180));
-  const h = Math.max(580, Math.round(Number(height) || 760));
+  const w = Math.max(380, Math.round(Number(width) || 1180));
+  const h = Math.max(520, Math.round(Number(height) || 760));
   mainWindow.setSize(w, h, true);
 });
 
